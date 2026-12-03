@@ -1,0 +1,2 @@
+# solatite-bot
+Solitaire Bot
